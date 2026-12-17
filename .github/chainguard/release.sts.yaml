@@ -5,6 +5,6 @@ subject_pattern: repo:hellofresh/health-go:(pull_request|ref:refs/heads/master)
 claim_pattern:
   repository_owner_id: "4430027"
   runner_environment: self-hosted
-  workflow_ref: hellofresh/health-go/.github/workflows/(base-branch|pr-branch-test|promote-release)\.yml@.*
+  workflow_ref: hellofresh/health-go/.github/workflows/(base-branch|pr-branch-test|promote-release)\.ya?ml@.*
 permissions:
   contents: write
